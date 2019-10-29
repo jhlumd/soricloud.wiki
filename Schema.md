@@ -11,7 +11,7 @@
 * a `user` has many people they follow (`follows`)
 * a `user` has many followers (`follows`)
 * a `user` has many `playlist`s
-* a `user` has many liked `track`s (through `like`s)
+* a `user` has many liked `track`s (through `likes`)
 * a `user` has many `comment`s
 ## `track`
 | column name  | data type | details                        |
@@ -23,3 +23,6 @@
 | `album_id`   | integer   | indexed, foreign key           |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
+* test test test
+* test test test
+## `likes`
