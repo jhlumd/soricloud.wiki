@@ -25,6 +25,12 @@
 | `updated_at` | datetime  | not null                       |
 * test test test
 * test test test
+## `album`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, indexed, primary key |
+* test test test
+* test test test
 ## `likes`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
@@ -35,7 +41,31 @@
 | `updated_at` | datetime  | not null                       |
 * test test test
 * test test test
-## `whatever`
+## `follows`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, indexed, primary key |
+* test test test
+* test test test
+## `comment`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, indexed, primary key |
+* test test test
+* test test test
+## `playlist`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, indexed, primary key |
+* test test test
+* test test test
+## `playlist_mapping`
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| `id`        | integer   | not null, indexed, primary key |
+* test test test
+* test test test
+## `comment`
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | `id`        | integer   | not null, indexed, primary key |
