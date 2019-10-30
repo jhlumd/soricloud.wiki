@@ -24,7 +24,7 @@
 * Logged in users can delete comments created on a track they uploaded.
 
 ### 6. User pages
-* Logged in users have a private dashboard of other users' tracks (and playlists).
+* Users have a private dashboard of other users' tracks (and playlists).
 * Users have a public profile of their own tracks (and playlists).
 
 ### 7. Bonus: Wave Forms
