@@ -8,11 +8,10 @@
 | `session_token`   | string    | not null, indexed, unique      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
-* a `user` has many `user`s they follow (through `follows`)
-* a `user` has many followers (`user`s through `follows`)
-* a `user` has many `playlist`s
-* a `user` has many liked `track`s (through `likes`)
+* a `user` has many `tracks`s
 * a `user` has many `comment`s
+
+***
 ## `track`
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
