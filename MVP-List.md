@@ -9,7 +9,7 @@
 ### 2. New account creation, login, and guest/demo login
 * Users can sign up, log in, log out.
 * Users can use a demo login to try the site.
-* Users can't upload tracks, follow other people, (create playlists, or like tracks) when not logged in.
+* Users can't upload tracks, (create playlists, like tracks, or follow other people) when not logged in.
 
 ### 3. Track CRUD
 * Logged in users can upload, listen to, (update,) and delete their own tracks.
