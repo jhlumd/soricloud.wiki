@@ -1,60 +1,83 @@
-# Test Test Test
-Test `Test`
 ```javascript
-{
-  entities: {
-    chirps: {
-      1: {
-        id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-      },
-      2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-      },
-      3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
+const sample = {
+    entities: {
+        users: {
+            1: {
+                id: 1,
+                username: "ericprydz",
+                email: "ericprydz@gmail.com",
+                uploadedTrackIds: [1, 2, 4],
+                authoredCommentIds: "do I need this?",
+                receivedCommentViaTrackIds: "do I need this?"
+            },
+            2: {
+                id: 2,
+                username: "jaehyuk",
+                email: "jaehyuk@gmail.com",
+                uploadedTrackIds: [3],
+                authoredCommentIds: "do I need this?",
+                receivedCommentViaTrackIds: "do I need this?"
+            }
+        },
+        tracks: {
+            1: {
+                id: 1,
+                title: "Terminal 5",
+                length: 529,
+                userId: 1,
+                receivedCommentIds: [1, 2],
+                createdAt: "DateTime"
+            },
+            2: {
+                id: 2,
+                title: "The Escort",
+                length: 445,
+                userId: 1,
+                receivedCommentIds: [3, 4, 5],
+                createdAt: "DateTime"
+            },
+            3: {
+                id: 3,
+                title: "My First Track",
+                length: 245,
+                userId: 2,
+                receivedCommentIds: [6],
+                createdAt: "DateTime"
+            }
+        },
+        comments: {
+            1: {
+                id: 1,
+                body: "Guess where this track got its title?",
+                timestamp: 34,
+                trackId: 1,
+                userId: 1,
+                createdAt: "DateTime",
+                updatedAt: "DateTime"
+            },
+            2: {
+                id: 2,
+                body: "This is the venue in NYC you first played out this track!",
+                timestamp: 34,
+                trackId: 1,
+                userId: 2,
+                createdAt: "DateTime",
+                updatedAt: "DateTime"
+            }
+        }
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
-      },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015.jpg"
-      }
+    errors: {
+        sessionErrors: ["Invalid username/password combination."],
+        trackFormErrors: ["Track title cannot be blank."],
+        commentFormErrors: ["Comment body cannot be blank."]
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
+    session: {
+        currentUserId: 2
+    },
+    ui: {
+        loading: false,
+        sorting: "what is sorting strategies for lists?",
+        pagination: "what is this?"
     }
-  },
-  ui: {
-    loading: true/false
-  },
-  errors: {
-    login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
-  session: { currentUserId: 25 }
-}
+};
 ```
