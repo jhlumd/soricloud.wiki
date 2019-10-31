@@ -13,5 +13,8 @@
 * `DELETE /api/session` - log out
 
 ### `tracks`
-* `GET /api/tracks` - returns all songs
-* `GET /api/tracks/:track_id` - returns a single song
+* `GET /api/tracks` - returns all tracks
+* `GET /api/tracks/:track_id` - returns a single track
+
+### `comments`
+* comments are on individual track show page
