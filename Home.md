@@ -1,4 +1,4 @@
-# SoundCloud Clone Design Documents
+## SoundCloud Clone Design Documents
 
 **[SoriCloud Live](https://example.herokuapp.com/)**
 * [MVP List](https://github.com/jhlumd/SoriCloud/wiki/MVP-List)
