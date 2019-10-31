@@ -5,7 +5,7 @@
 ## API Endpoints
 
 ### `users`
-* `GET /api/users` - returns user info
+* `GET /api/users/:user_id` - returns user public profile
 * `POST /api/users` - sign up a new user
 
 ### `session`
@@ -17,4 +17,5 @@
 * `GET /api/tracks/:track_id` - returns a single track
 
 ### `comments`
-* comments are on individual track show page
+* `GET /api/tracks/:track_id/comments` - returns all comments on a track
+* `POST /api/tracks/:track_id/comments` - post a comment on a track
