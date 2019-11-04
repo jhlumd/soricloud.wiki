@@ -6,17 +6,17 @@ const sample = {
                 id: 1,
                 username: "ericprydz",
                 email: "ericprydz@gmail.com",
-                uploadedTrackIds: [1, 2, 4],
-             /* authoredCommentIds: [],
-                receivedCommentViaTrackIds: [] */
+                uploadedTrackIds: [1, 2, 4]//,
+             // authoredCommentIds: [],
+             // receivedCommentViaTrackIds: []
             },
             2: {
                 id: 2,
                 username: "jaehyuk",
                 email: "jaehyuk@gmail.com",
-                uploadedTrackIds: [3],
-             /* authoredCommentIds: [],
-                receivedCommentViaTrackIds: [] */
+                uploadedTrackIds: [3]//,
+             // authoredCommentIds: [],
+             // receivedCommentViaTrackIds: []
             }
         },
         tracks: {
@@ -81,9 +81,9 @@ const sample = {
         currentUserId: 2
     },
     ui: {
-        loading: false,
-     /* sorting: "what is sorting strategies for lists?",
-        pagination: "what is this?" */
+        loading: false//,
+     // sorting: "what is sorting strategies for lists?",
+     // pagination: "what is this?"
     }
 };
 ```
