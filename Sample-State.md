@@ -7,22 +7,24 @@ const sample = {
                 username: "ericprydz",
                 email: "ericprydz@gmail.com",
                 uploadedTrackIds: [1, 2, 4],
-                authoredCommentIds: "do I need this?",
-                receivedCommentViaTrackIds: "do I need this?"
+                ---authoredCommentIds: [],
+                ---receivedCommentViaTrackIds: []
             },
             2: {
                 id: 2,
                 username: "jaehyuk",
                 email: "jaehyuk@gmail.com",
                 uploadedTrackIds: [3],
-                authoredCommentIds: "do I need this?",
-                receivedCommentViaTrackIds: "do I need this?"
+                ---authoredCommentIds: [],
+                ---receivedCommentViaTrackIds: []
             }
         },
         tracks: {
             1: {
                 id: 1,
                 title: "Terminal 5",
+                genre: "electronic",
+                description: "description description",
                 length: 529,
                 userId: 1,
                 receivedCommentIds: [1, 2],
@@ -31,6 +33,8 @@ const sample = {
             2: {
                 id: 2,
                 title: "The Escort",
+                genre: "electronic",
+                description: "description description",
                 length: 445,
                 userId: 1,
                 receivedCommentIds: [3, 4, 5],
@@ -39,6 +43,8 @@ const sample = {
             3: {
                 id: 3,
                 title: "My First Track",
+                genre: "rock",
+                description: "description description",
                 length: 245,
                 userId: 2,
                 receivedCommentIds: [6],
@@ -76,8 +82,8 @@ const sample = {
     },
     ui: {
         loading: false,
-        sorting: "what is sorting strategies for lists?",
-        pagination: "what is this?"
+        ---sorting: "what is sorting strategies for lists?",
+        ---pagination: "what is this?"
     }
 };
 ```
