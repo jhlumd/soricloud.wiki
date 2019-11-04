@@ -11,14 +11,14 @@
 * Users can use a demo login to try the site.
 * Users can't upload tracks, (create playlists, like tracks, or follow other people) when not logged in.
 
-### 3. Track CRUD (2 days)
+### 3. Tracks CRUD (2 days)
 * Logged in users can upload, listen to, and delete their own tracks.
 * Any user can listen to tracks uploaded by anyone.
 
 ### 4. Playing tracks with progress bar with continuous play (2 days)
 * Users can navigate to different pages within the website without interrupting the currently playing track (and playlist).
 
-### 5. Comments (2 days)
+### 5. Comments CRUD (2 days)
 * Logged in users can create comments on (specific timestamps of) a track.
 * Logged in users can edit and delete their own comments.
 * Logged in users can delete comments created on a track they uploaded.
