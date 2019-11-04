@@ -7,8 +7,8 @@ const sample = {
                 username: "ericprydz",
                 email: "ericprydz@gmail.com",
                 uploadedTrackIds: [1, 2, 4],
-                ---authoredCommentIds: [],
-                ---receivedCommentViaTrackIds: []
+             /* ---authoredCommentIds: [],
+                ---receivedCommentViaTrackIds: [] */
             },
             2: {
                 id: 2,
