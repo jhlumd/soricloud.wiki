@@ -12,7 +12,7 @@
 * Users can't upload tracks, (create playlists, like tracks, or follow other people) when not logged in.
 
 ### 3. Track CRUD (2 days)
-* Logged in users can upload, listen to, (update,) and delete their own tracks.
+* Logged in users can upload, listen to, and delete their own tracks.
 * Any user can listen to tracks uploaded by anyone.
 
 ### 4. Playing tracks with progress bar with continuous play (2 days)
