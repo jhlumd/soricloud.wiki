@@ -20,7 +20,7 @@
 | `id`          | integer   | not null, indexed, primary key |
 | `title`       | string    | not null, indexed              |
 | `genre`       | string    |                                |
-| `description` | string    |                                |
+| `description` | text      |                                |
 | `length`      | integer   | not null                       |
 | `user_id`     | integer   | not null, indexed, foreign key |
 | `created_at`  | datetime  | not null                       |
