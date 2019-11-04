@@ -15,14 +15,16 @@
 ***
 
 ## `track`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, indexed, primary key |
-| `title`      | string    | not null, indexed              |
-| `length`     | integer   | not null                       |
-| `user_id`    | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name   | data type | details                        |
+|---------------|-----------|--------------------------------|
+| `id`          | integer   | not null, indexed, primary key |
+| `title`       | string    | not null, indexed              |
+| `genre`       | string    |                                |
+| `description` | string    |                                |
+| `length`      | integer   | not null                       |
+| `user_id`     | integer   | not null, indexed, foreign key |
+| `created_at`  | datetime  | not null                       |
+| `updated_at`  | datetime  | not null                       |
 * a `track` belongs to a `user`
 * a `track` has many `comments`
 * the `length` is the length of a `track` in seconds
