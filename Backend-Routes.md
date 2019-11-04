@@ -17,8 +17,8 @@
 * `GET /api/tracks/:id` - returns a track's show page
 * `DELETE /api/tracks/:id` - delete a track (owner of track)
 
-### `comments` (superfluous?)
+### `comments`
 * `GET /api/tracks/:track_id/comments` - returns all comments on a track (part of a track's show page)
-* `POST /api/tracks/:track_id/comments` - post a comment on a track
+* `POST /api/comments` - post a comment on a particular track (prevent superfluous route)
 * `PATCH /api/tracks/:track_id/comments/:id` - edit a comment (author of comment)
 * `DELETE /api/tracks/:track_id/comments/:id` - remove a comment (author of comment AND owner of track)
