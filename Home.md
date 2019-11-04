@@ -1,3 +1,5 @@
+Welcome to the SoriCloud Wiki!
+
 # SoundCloud Clone Design Documents
 
 **_[SoriCloud Live](https://example.herokuapp.com/)_**
