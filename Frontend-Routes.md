@@ -1,6 +1,49 @@
 ## Component Hierarchy
-* Root
-  * App
-    * NavBar
-    * Main
-    * Footer
+* `Root`
+  * `App`
+    * Top `NavBar`
+    * (Main Content Components)
+    * Bottom music player `Footer`
+
+## Main Content Components
+
+***
+
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+
+***
+
+* `/feed`
+  * `TrackIndex`
+    * `TrackIndexItem`
+
+***
+
+* `/users/:userId`
+  * `UserShow` / `ProfileComponent`
+  * `TrackIndex`
+    * `TrackIndexItem`
+
+***
+
+* `/tracks/:trackId`
+  * `TrackShow`
+  * `CommentIndex`
+    * `CommentIndexItem`
+
+***
+
+* `/tracks/new`
+  * `TrackForm`
+
+***
+
+* `/tracks/:trackId/comments/new`
+  * `CommentForm`
+* `/tracks/:trackId/comments/edit`
+  * `CommentForm`
