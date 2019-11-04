@@ -6,7 +6,7 @@ const sample = {
                 id: 1,
                 username: "ericprydz",
                 email: "ericprydz@gmail.com",
-                uploadedTrackIds: [1, 2, 4]//,
+                uploadedTrackIds: [1, 2, 4]
              // authoredCommentIds: [],
              // receivedCommentViaTrackIds: []
             },
@@ -14,7 +14,7 @@ const sample = {
                 id: 2,
                 username: "jaehyuk",
                 email: "jaehyuk@gmail.com",
-                uploadedTrackIds: [3]//,
+                uploadedTrackIds: [3]
              // authoredCommentIds: [],
              // receivedCommentViaTrackIds: []
             }
@@ -81,7 +81,7 @@ const sample = {
         currentUserId: 2
     },
     ui: {
-        loading: false//,
+        loading: false
      // sorting: "what is sorting strategies for lists?",
      // pagination: "what is this?"
     }
