@@ -7,8 +7,6 @@
 
 ## Main Content Components
 
-***
-
 * `/`
   * `Splash`
 * `/login`
