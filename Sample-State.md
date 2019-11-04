@@ -7,16 +7,12 @@ const sample = {
                 username: "ericprydz",
                 email: "ericprydz@gmail.com",
                 uploadedTrackIds: [1, 2, 4]
-             // authoredCommentIds: [],
-             // receivedCommentViaTrackIds: []
             },
             2: {
                 id: 2,
                 username: "jaehyuk",
                 email: "jaehyuk@gmail.com",
                 uploadedTrackIds: [3]
-             // authoredCommentIds: [],
-             // receivedCommentViaTrackIds: []
             }
         },
         tracks: {
