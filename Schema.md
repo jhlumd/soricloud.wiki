@@ -27,7 +27,7 @@
 | `updated_at`  | datetime  | not null                       |
 * a `track` belongs to a `user`
 * a `track` has many `comments`
-* the `length` is the length of a `track` in seconds
+* the `length` is the duration of a `track` in seconds
 
 ***
 
