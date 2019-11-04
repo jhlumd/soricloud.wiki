@@ -35,15 +35,12 @@
   * `TrackShow`
   * `CommentIndex`
     * `CommentIndexItem`
+  * `/tracks/:trackId/comments/new`
+    * `CommentForm`
+  * `/tracks/:trackId/comments/edit`
+    * `CommentForm`
 
 ***
 
 * `/tracks/new`
   * `TrackForm`
-
-***
-
-* `/tracks/:trackId/comments/new`
-  * `CommentForm`
-* `/tracks/:trackId/comments/edit`
-  * `CommentForm`
