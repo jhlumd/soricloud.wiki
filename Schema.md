@@ -6,6 +6,7 @@
 | `email`           | string    | not null, indexed, unique      |
 | `password_digest` | string    | not null, indexed              |
 | `session_token`   | string    | not null, indexed, unique      |
+| `image_url`       | string    |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 * a `user` has many `tracks`
@@ -19,6 +20,7 @@
 |---------------|-----------|--------------------------------|
 | `id`          | integer   | not null, indexed, primary key |
 | `title`       | string    | not null, indexed              |
+| `image_url`   | string    |                                |
 | `genre`       | string    |                                |
 | `description` | text      |                                |
 | `length`      | integer   | not null                       |
