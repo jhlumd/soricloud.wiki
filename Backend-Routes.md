@@ -14,6 +14,7 @@
 
 ### `tracks`
 * `GET /api/tracks` - returns all tracks
+* `POST /api/tracks` - upload a track
 * `GET /api/tracks/:id` - returns a track's show page
 * `DELETE /api/tracks/:id` - delete a track (owner of track)
 
