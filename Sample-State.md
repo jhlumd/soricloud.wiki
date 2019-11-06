@@ -69,15 +69,16 @@ const sample = {
         }
     },
     errors: {
-        sessionErrors: ["Invalid username/password combination."],
-        trackFormErrors: ["Track title cannot be blank."],
-        commentFormErrors: ["Comment body cannot be blank."]
+        session: ["Invalid username/password combination."],
+        trackForm: ["Track title cannot be blank."],
+        commentForm: ["Comment body cannot be blank."]
     },
     session: {
         currentUserId: 2
     },
     ui: {
-        loading: false
+        modal: null
+     // loading: false,
      // sorting: "what is sorting strategies for lists?",
      // pagination: "what is this?"
     }
